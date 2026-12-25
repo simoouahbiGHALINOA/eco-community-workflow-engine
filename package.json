@@ -1,5 +1,5 @@
 {
-  "name": "eco-community-workflow-engine",
+  "name": "@eco/community-workflow-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
